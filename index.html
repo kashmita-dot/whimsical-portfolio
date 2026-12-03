@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Sora Mimi – Portfolio websites on your own domain</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="sky" aria-hidden="true"></div>
+    <div class="wrap">
+        <nav><b>Sora Mimi ✦</b>
+            <div><a href="#work">Work</a><a href="#domain">Domain</a><a href="#pricing">Pricing</a><a
+                    href="#contact">Hire me</a></div>
+        </nav>
+        <header class="hero">
+            <div>
+                <h1 id="name">Sora Mimi</h1>
+                <p>I build portfolio websites that help you get clients. You get your own domain name, a site that loads
+                    fast, and a little bit of magic.</p>
+                <a class="btn" href="#contact">Get my portfolio</a><a class="btn alt" href="#work">See sample sites</a>
+                <p class="catch">Stars caught: <output id="count" aria-live="polite">0 – click the portrait!</output>
+                </p>
+            </div>
+            <div class="stage">
+                <div class="orb" aria-hidden="true"><i>✦</i><i>★</i><i>✧</i></div>
+                <div class="blob" id="blob" role="button" tabindex="0"
+                    aria-label="Ink illustration of a girl with long dark hair among stars. Press to catch stars.">
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <div class="tape" aria-hidden="true">
+        <div><span>★ Your own .in or .com</span><span>✦ Mobile friendly</span><span>★ Fast hosting</span><span>✦ Contact
+                form</span><span>★ Your own .in or .com</span><span>✦ Mobile friendly</span><span>★ Fast
+                hosting</span><span>✦ Contact form</span></div>
+    </div>
+
+    <section id="work">
+        <div class="wrap">
+            <h2>Portfolio sites I have built</h2>
+            <p class="lead">Three sample sites for different kinds of creators. Each one has its own look, its own
+                domain and a form that sends clients straight to you.</p>
+            <div class="grid">
+                <div class="card">
+                    <div class="bar" aria-hidden="true"><i></i><i></i><span>www.pixelandpetal.in</span></div>
+                    <div class="pic p1" role="img" aria-label="Sample photographer portfolio site"></div>
+                    <h3>Pixel &amp; Petal</h3>
+                    <p>Portfolio for a wedding photographer</p>
+                </div>
+                <div class="card">
+                    <div class="bar" aria-hidden="true"><i></i><i></i><span>www.inkandember.com</span></div>
+                    <div class="pic p2" role="img" aria-label="Sample illustrator portfolio site"></div>
+                    <h3>Ink &amp; Ember</h3>
+                    <p>Portfolio for an illustrator</p>
+                </div>
+                <div class="card">
+                    <div class="bar" aria-hidden="true"><i></i><i></i><span>www.tarabeats.in</span></div>
+                    <div class="pic p3" role="img" aria-label="Sample musician portfolio site"></div>
+                    <h3>Tara Beats</h3>
+                    <p>Portfolio for an indie musician</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="domain">
+        <div class="wrap">
+            <h2>Your name in the address bar</h2>
+            <p class="lead">Every site I make lives on your own domain, not a free link. Type your name to see how it
+                will look.</p>
+            <div class="domain"><label for="dname"><b>Your name or brand</b></label>
+                <input id="dname" placeholder="e.g. Riya Sharma" autocomplete="off">
+                <div class="addr" id="addr" aria-live="polite">https://www.yourname.in</div>
+                <div class="tlds" role="group" aria-label="Domain ending"><button type="button" data-t=".in"
+                        aria-pressed="true">.in</button><button type="button" data-t=".com"
+                        aria-pressed="false">.com</button><button type="button" data-t=".co.in"
+                        aria-pressed="false">.co.in</button><button type="button" data-t=".design"
+                        aria-pressed="false">.design</button></div>
+                <p class="note">This is only a preview. I check whether the name is free when we talk.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="waves" id="pricing">
+        <div class="wrap">
+            <h2>Simple prices in rupees</h2>
+            <p class="lead">One-time build price. The first year of your domain and hosting is included.</p>
+            <div class="svc three">
+                <div>
+                    <h3>Starter</h3><span class="big">₹4,000</span>
+                    <ul>
+                        <li>1-page portfolio</li>
+                        <li>Mobile friendly</li>
+                        <li>Contact button</li>
+                    </ul>
+                    <p>Ready in <b>5 days</b></p>
+                </div>
+                <div>
+                    <h3>Standard</h3><span class="big">₹5,000</span>
+                    <ul>
+                        <li>Up to 5 pages</li>
+                        <li>Gallery and contact form</li>
+                        <li>Basic Google search setup</li>
+                    </ul>
+                    <p>Ready in <b>10 days</b></p>
+                </div>
+                <div>
+                    <h3>Premium</h3><span class="big">₹10,000</span>
+                    <ul>
+                        <li>Up to 10 pages</li>
+                        <li>Blog or booking form</li>
+                        <li>Custom animations</li>
+                    </ul>
+                    <p>Ready in <b>3 weeks</b></p>
+                </div>
+            </div>
+            <p class="lead" style="margin:28px 0 0">From the second year, domain and hosting cost about ₹1,499 a year.
+                Changes after launch: ₹499 per update.</p>
+        </div>
+    </section>
+
+    <section id="process">
+        <div class="wrap">
+            <h2>How it works</h2>
+            <p class="lead">You only need to send me your work and your name.</p>
+            <ol>
+                <li>
+                    <h3>Chat</h3>
+                    <p>Tell me about you, your work and your dream clients.</p>
+                </li>
+                <li>
+                    <h3>Design</h3>
+                    <p>You see a preview of the home page and pick the style.</p>
+                </li>
+                <li>
+                    <h3>Build</h3>
+                    <p>I make every page. Two rounds of changes are included.</p>
+                </li>
+                <li>
+                    <h3>Launch</h3>
+                    <p>Your site goes live on your own domain, with a short guide.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section>
+        <div class="wrap">
+            <h2>Kind words</h2><br>
+            <div class="q">
+                <blockquote>Sora made my portfolio in one week. I got two wedding bookings right after I shared the
+                    link.<cite>Sample client, photographer</cite></blockquote>
+                <blockquote>Clear prices in rupees and no surprises. My site looks like me, and my name is the
+                    address.<cite>Sample client, illustrator</cite></blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="contact">
+        <div class="wrap">
+            <h2>Ready for your own corner of the internet?</h2>
+            <p class="lead" style="margin-inline:auto">Tell me about your work. I take 4 new sites a month.</p>
+            <form id="brief">
+                <label>Your name<input name="name" required autocomplete="name"></label>
+                <label>Email<input name="email" type="email" required autocomplete="email"></label>
+                <label>Plan<select name="type">
+                        <option>Starter (₹4,000)</option>
+                        <option>Standard (₹5,000)</option>
+                        <option>Premium (₹10,000)</option>
+                        <option>Not sure yet</option>
+                    </select></label>
+                <label>About you and your work<textarea name="msg" rows="4" required></textarea></label>
+                <button class="btn" type="submit">Send my details</button>
+            </form>
+        </div>
+    </section>
+    <footer>© 2026 Sora Mimi. Sample portfolio.</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
